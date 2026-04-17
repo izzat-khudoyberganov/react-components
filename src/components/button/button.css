@@ -1,0 +1,38 @@
+.btn,
+.btn__light {
+    width: 157px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 46px;
+    font-size: 12px;
+    line-height: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: 0.3s;
+    border-radius: 4px;
+}
+
+.btn {
+    background-color: rgba(110, 56, 247, 1);
+    color: #fff;
+    border: 1px solid rgba(110, 56, 247, 1);
+}
+
+.btn:hover {
+    cursor: pointer;
+    background-color: #fff;
+    color: rgba(110, 56, 247, 1);
+}
+
+.btn__light {
+    border: 1px solid rgba(110, 56, 247, 1);
+    background-color: #fff;
+    color: rgba(110, 56, 247, 1);
+}
+
+.btn__light:hover {
+    cursor: pointer;
+    background-color: rgba(110, 56, 247, 1);
+    color: #fff;
+}
